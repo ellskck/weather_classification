@@ -8,7 +8,7 @@ Author: Elif Sema Küçük (231101056).
 | File | Content |
 |---|---|
 | `weather_classification.ipynb` | The whole project in one notebook: data, embeddings, the split, every method, figures, clustering and the final test evaluation |
-| `results/` | Outputs of the run used in the report (tables as CSV, figures, `summary.json`) |
+| `results.zip` | Outputs of the run used in the report (tables as CSV, figures, split indices, `summary.json`) |
 
 ## Data
 
